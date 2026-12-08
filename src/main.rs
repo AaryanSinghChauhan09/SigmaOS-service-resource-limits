@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-service-resource-limits — resource limits CLI.
 //!
 //! Commands:
