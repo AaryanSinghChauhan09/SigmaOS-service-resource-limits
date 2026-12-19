@@ -1,6 +1,6 @@
 ---
 name: sigmaos-service-resource-limits-maintenance
-description: Maintain SigmaOS-service-resource-limits (system): service resource limits
+description: "Maintain SigmaOS-service-resource-limits (system): service resource limits"
 ---
 
 # SigmaOS-service-resource-limits Maintenance & Parity Skill
