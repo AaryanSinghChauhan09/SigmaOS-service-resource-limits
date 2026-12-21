@@ -7,7 +7,7 @@ description = "service resource limits"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-service-resource-limits"]
 depends_on = []
 
 [maturity]
