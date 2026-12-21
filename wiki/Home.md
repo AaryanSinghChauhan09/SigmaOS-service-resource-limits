@@ -4,7 +4,7 @@ service resource limits
 
 ## Overview
 
-`SigmaOS-service-resource-limits` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-service-resource-limits` — service resource limits. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
