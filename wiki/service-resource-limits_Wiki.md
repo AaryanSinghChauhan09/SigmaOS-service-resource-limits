@@ -4,7 +4,7 @@ service resource limits
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-service-resource-limits`
 - **Maturity:** Implemented
 - **Language:** rust
 
