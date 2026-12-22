@@ -3,7 +3,7 @@ name = "SigmaOS-service-resource-limits"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS service-resource-limits component - init_system"
+description = "service resource limits"
 
 [lib]
 name = "service_resource_limits"
